@@ -1,3 +1,5 @@
-Welcome to the prolificli wiki!
+Welcome to the `prolificli` wiki!
+
+This wiki aims to help explain some of the features within the application.
 
 - [Field names](https://github.com/benmatselby/prolificli/wiki/Fields-you-can-use-in-the-non-interactive-list-study-command) you can use in the `study list --non-interactive --fields` command.
